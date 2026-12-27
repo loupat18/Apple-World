@@ -1,0 +1,60 @@
+[
+  {
+    "id": "iphone-x",
+    "category": "iPhone",
+    "name": "iPhone X",
+    "year": 2017,
+    "physicalLabel": "Ricondizionato",
+    "pricePhysical": 190,
+    "priceOnline": 160,
+    "colors": [
+      { "name": "Grigio siderale", "hex": "#4f5054", "image": "" },
+      { "name": "Argento", "hex": "#e3e4e5", "image": "" }
+    ],
+    "links": [
+      { "store": "Amazon", "url": "https://www.amazon.it/s?k=iPhone+X+ricondizionato" },
+      { "store": "Swappie", "url": "https://swappie.com/it/iphone/iphone-x/" },
+      { "store": "Back Market", "url": "https://www.backmarket.it/it-it/search?q=iphone+x" }
+    ]
+  },
+  {
+    "id": "macbook-air-m1",
+    "category": "MacBook",
+    "name": "MacBook Air 13\" M1",
+    "year": 2020,
+    "physicalLabel": "Fisico",
+    "pricePhysical": 799,
+    "priceOnline": 699,
+    "colors": [
+      { "name": "Grigio siderale", "hex": "#5f6368", "image": "" },
+      { "name": "Argento", "hex": "#d7d8da", "image": "" },
+      { "name": "Oro", "hex": "#e4cbb7", "image": "" }
+    ],
+    "links": [
+      { "store": "Amazon", "url": "https://www.amazon.it/s?k=MacBook+Air+M1" },
+      { "store": "MediaWorld", "url": "https://www.mediaworld.it/it/search.html?query=macbook%20air%20m1" },
+      { "store": "Unieuro", "url": "https://www.unieuro.it/online/search?q=macbook%20air%20m1" }
+    ]
+  },
+  {
+    "id": "ipad-air-m1",
+    "category": "iPad",
+    "name": "iPad Air (5ª gen) M1",
+    "year": 2022,
+    "physicalLabel": "Ricondizionato",
+    "pricePhysical": 499,
+    "priceOnline": 439,
+    "colors": [
+      { "name": "Grigio siderale", "hex": "#6a6e73", "image": "" },
+      { "name": "Galassia", "hex": "#e8e3d9", "image": "" },
+      { "name": "Rosa", "hex": "#e7d2cf", "image": "" },
+      { "name": "Viola", "hex": "#b7b2c7", "image": "" },
+      { "name": "Blu", "hex": "#6f92a8", "image": "" }
+    ],
+    "links": [
+      { "store": "Amazon", "url": "https://www.amazon.it/s?k=iPad+Air+M1" },
+      { "store": "MediaWorld", "url": "https://www.mediaworld.it/it/search.html?query=ipad%20air%20m1" },
+      { "store": "Unieuro", "url": "https://www.unieuro.it/online/search?q=ipad%20air%20m1" }
+    ]
+  }
+]

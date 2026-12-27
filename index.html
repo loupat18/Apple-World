@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple Catalog IT</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>Apple Catalog</h1>
+      <span class="badge-update">Prezzi medi IT • Dic 2026</span>
+    </div>
+    <input type="search" id="searchInput" placeholder="Cerca modello (es. 15 Pro, Air M3)..." />
+  </header>
+
+  <nav class="filters" id="categoryFilters">
+    <button class="chip active" data-category="Tutti">Tutti</button>
+    <button class="chip" data-category="iPhone">iPhone</button>
+    <button class="chip" data-category="MacBook">MacBook</button>
+    <button class="chip" data-category="iPad">iPad</button>
+  </nav>
+
+  <main class="grid" id="catalogGrid"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
